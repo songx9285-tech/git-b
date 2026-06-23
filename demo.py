@@ -1,1 +1,1 @@
-print("好人")
+print("Hello")
